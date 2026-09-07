@@ -43,8 +43,8 @@ async function loadTerser() {
 const source = (await readFile(resolve(root, 'src/cleanselection.js'), 'utf8'))
   .replace(/\r\n/g, '\n')
   .trimEnd() + '\n';
-if (!source.includes("CleanSelection.version = '1.1.0'")) {
-  throw new Error('The source version does not match package version 1.1.0.');
+if (!source.includes("CleanSelection.version = '1.1.1'")) {
+  throw new Error('The source version does not match package version 1.1.1.');
 }
 
 const terser = await loadTerser();

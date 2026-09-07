@@ -29,7 +29,7 @@ const source = await readFile(resolve(root, 'src/cleanselection.js'), 'utf8');
 const readable = await readFile(resolve(root, 'dist/cleanselection.js'), 'utf8');
 const minified = await readFile(resolve(root, 'dist/cleanselection.min.js'), 'utf8');
 const plugin = await readFile(resolve(root, 'wordpress/clean-selection/clean-selection.php'), 'utf8');
-if (packageJson.version !== '1.1.0' || !source.includes("version = '1.1.0'") || !plugin.includes('Version: 1.1.0')) {
+if (packageJson.version !== '1.1.1' || !source.includes("version = '1.1.1'") || !plugin.includes('Version: 1.1.1')) {
   throw new Error('Release versions are not synchronized.');
 }
 if (!minified.includes('@license MIT') || !minified.includes('window.CleanSelection')) {

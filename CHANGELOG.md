@@ -5,6 +5,13 @@
 
 This project follows [Semantic Versioning](https://semver.org/). Dates use ISO 8601.
 
+## [1.1.1] - 2026-09-07
+
+- Indexed text fragments by vertical position to reduce brush hit-testing work on long pages.
+- Reused the grapheme segmenter across text nodes while preserving Unicode and fallback behavior.
+- Added regression coverage for detection equivalence, geometry rebuilding, and segmentation.
+- Preserved all existing options, public functions, selection rules, and animation timing.
+
 ## [1.1.0] - 2026-07-17
 
 - Preserved multiselections across responsive reflow through semantic text-run restoration.
@@ -22,3 +29,5 @@ This project follows [Semantic Versioning](https://semver.org/). Dates use ISO 8
 
 [1.0.0]: https://github.com/cleanselection/cleanselection/releases/tag/v1.0.0
 [1.1.0]: https://github.com/cleanselection/cleanselection/releases/tag/v1.1.0
+
+[1.1.1]: https://github.com/cleanselection/cleanselection/releases/tag/v1.1.1

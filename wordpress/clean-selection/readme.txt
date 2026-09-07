@@ -4,7 +4,7 @@ Tags: selection, copy, comments, multiselect, accessibility
 Requires at least: 6.0
 Tested up to: 7.0
 Requires PHP: 7.4
-Stable tag: 1.1.0
+Stable tag: 1.1.1
 License: GPLv2 or later
 
 Airbrush-style text selection with copy, WordPress comment quoting, and persistent multiselect workflows.
@@ -37,6 +37,9 @@ When Theme-controlled classes is selected, use `.clean-selection-wp-popup` and i
 The operational Clean Selection core is minified with Terser. Its complete readable source is included beside it as `assets/js/cleanselection.js`. Project source and build tooling are published at https://github.com/cleanselection/cleanselection.
 
 == Changelog ==
+
+= 1.1.1 =
+* Improved brush hit detection and text segmentation without changing selection settings or behavior.
 
 = 1.1.0 =
 * Allowed 0.01 increments for fractional brush controls and 0.001 values for Fog fade speed.

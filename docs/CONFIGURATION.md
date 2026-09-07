@@ -3,7 +3,7 @@
 
 # Configuration
 
-All options are optional. Values below are the `1.1.0` defaults.
+All options are optional. Values below are the `1.1.1` defaults.
 
 ## Brush and rendering
 

@@ -3,7 +3,7 @@
  * Plugin Name: Clean Selection
  * Plugin URI: https://cleanselection.com/
  * Description: Airbrush-style text selection with copy, comment reply, and multiselect workflows.
- * Version: 1.1.0
+ * Version: 1.1.1
  * Requires at least: 6.0
  * Requires PHP: 7.4
  * Author: kotoverse
@@ -23,9 +23,9 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'CLEAN_SELECTION_WP_VERSION', '1.1.0' );
+define( 'CLEAN_SELECTION_WP_VERSION', '1.1.1' );
 if ( ! defined( 'CLEAN_SELECTION_CORE_VERSION' ) ) {
-	define( 'CLEAN_SELECTION_CORE_VERSION', '1.1.0' );
+	define( 'CLEAN_SELECTION_CORE_VERSION', '1.1.1' );
 }
 define( 'CLEAN_SELECTION_WP_FILE', __FILE__ );
 define( 'CLEAN_SELECTION_WP_DIR', plugin_dir_path( __FILE__ ) );
