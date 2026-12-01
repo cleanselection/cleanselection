@@ -3,7 +3,7 @@
 
 # WordPress plugin
 
-The plugin in `wordpress/clean-selection` is released with the library and uses the same `1.1.1` release version.
+The plugin in `wordpress/clean-selection` is released with the library and uses the same `1.1.2` release version.
 
 It supports public post types, post content, individual comments, copy, quote-in-reply, and multi-excerpt workflows. Settings include separate post/comment geometry, brush and cursor appearance, copied-fragment color, centered popup placement, and a viewport-aware touch controller. Settings are available under **Settings → Clean Selection**. Theme-controlled popups expose stable `clean-selection-wp-popup` classes while the default popup uses shadow DOM.
 

@@ -46,9 +46,12 @@
   }
 
   function getCommentMetadata(element) {
-    const root = element.closest('[id^="comment-"], .comment, [data-comment-id]');
+    const commentSelector = '[id^="comment-"], .comment, [data-comment-id]';
+    const root = element.closest(commentSelector);
     const rawId = root?.dataset.commentId || root?.id?.match(/comment-(\d+)/)?.[1] || '';
-    const authorNode = root?.querySelector('.comment-author .fn, .comment-author-name, [rel="external nofollow ugc"]');
+    const authorSelector = '.wp-block-comment-author-name, .comment-author .fn, .comment-author-name, [rel="external nofollow ugc"]';
+    const authorNode = root && [...root.querySelectorAll(authorSelector)]
+      .find(node => node.closest(commentSelector) === root);
 
     return {
       id: rawId,

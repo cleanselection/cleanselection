@@ -5,6 +5,11 @@
 
 This project follows [Semantic Versioning](https://semver.org/). Dates use ISO 8601.
 
+## [1.1.2] - 2026-12-01
+
+- Added WordPress block-comment author metadata to comment quotes.
+- Updated the WordPress compatibility metadata through WordPress 7.2.
+
 ## [1.1.1] - 2026-09-07
 
 - Indexed text fragments by vertical position to reduce brush hit-testing work on long pages.
@@ -31,3 +36,4 @@ This project follows [Semantic Versioning](https://semver.org/). Dates use ISO 8
 [1.1.0]: https://github.com/cleanselection/cleanselection/releases/tag/v1.1.0
 
 [1.1.1]: https://github.com/cleanselection/cleanselection/releases/tag/v1.1.1
+[1.1.2]: https://github.com/cleanselection/cleanselection/releases/tag/v1.1.2

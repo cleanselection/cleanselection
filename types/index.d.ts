@@ -3,7 +3,7 @@
 
 declare class CleanSelection {
   constructor(element: HTMLElement, options?: CleanSelection.Options);
-  static readonly version: '1.1.1';
+  static readonly version: '1.1.2';
   static attach(element: HTMLElement, options?: CleanSelection.Options): CleanSelection;
   static readonly popupThemeTokens: Readonly<Record<string, string>>;
   static readonly touchEraseBarThemeTokens: Readonly<Record<string, string>>;

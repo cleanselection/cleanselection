@@ -17,7 +17,7 @@ const instance = CleanSelection.attach(element, options);
 
 ### `CleanSelection.version`
 
-The library version string, currently `1.1.1`.
+The library version string, currently `1.1.2`.
 
 ### `CleanSelection.attach(element, options?)`
 

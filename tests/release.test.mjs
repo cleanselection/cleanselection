@@ -19,7 +19,7 @@ test('browser source exposes the documented public surface', async () => {
     'getSelectionState()',
     'CleanSelection.createPopupShell',
     'CleanSelection.getModeController',
-    "CleanSelection.version = '1.1.1'"
+    "CleanSelection.version = '1.1.2'"
   ]) {
     assert.ok(source.includes(token), `missing ${token}`);
   }
